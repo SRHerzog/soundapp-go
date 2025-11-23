@@ -1,0 +1,29 @@
+================================================================================
+  INSTRUMENT CLASSIFICATION TEST RESULTS
+================================================================================
+
+Training Summary:
+  - Trumpet model trained on 3 files
+  - Saxophone model trained on 3 files
+
+Test Results:
+--------------------------------------------------------------------------------
+File                                     Trumpet Model        Saxophone Model     
+--------------------------------------------------------------------------------
+110_Gsm_Tenor_227_SP02.wav               trumpet              saxophone ✓         
+120_Fm_Alto_227_SP01.wav                 trumpet              saxophone ✓         
+125_A#m_Alto_227_SP05.wav                trumpet              saxophone ✓         
+125_G#_Loop_Trumpet_265_SP03.wav         trumpet ✓            saxophone           
+140_Gm_Loop_Trumpet_265_SP03.wav         trumpet ✓            saxophone           
+170_D#m_Loop_Trumpet_265_SP03.wav        trumpet ✓            saxophone           
+--------------------------------------------------------------------------------
+
+Accuracy Summary:
+  - Trumpet model on trumpet files: 100.0% (3/3 correct)
+  - Saxophone model on saxophone files: 100.0% (3/3 correct)
+
+Legend:
+  ✓ = Correct prediction
+  ✗ = Incorrect prediction
+
+================================================================================
